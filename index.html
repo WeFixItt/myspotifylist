@@ -2,34 +2,103 @@
 <html>
 <head>
   <meta charset="UTF-8">
-  <title>Rap Playlist by Iconx9912</title>
+  <title>Rap Playlist</title>
   <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
     body {
-      background: #121212;
+      background: linear-gradient(135deg, #0f0f0f 0%, #1a1a2e 100%);
       color: white;
-      font-family: Arial, sans-serif;
-      text-align: center;
-      padding: 40px;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 20px;
+    }
+
+    .container {
+      max-width: 1100px;
+      width: 100%;
+    }
+
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 20px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      background: linear-gradient(135deg, #1db954 0%, #1ed760 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .subtitle {
+      font-size: 1em;
+      color: #b3b3b3;
+      margin-bottom: 40px;
+      font-weight: 300;
     }
 
     iframe {
+      width: 100%;
+      height: 800px;
       border-radius: 12px;
-      margin-top: 20px;
+      border: none;
+      display: block;
+      box-shadow: 0 20px 60px rgba(29, 185, 84, 0.2);
+    }
+
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 1.8em;
+      }
+
+      .subtitle {
+        font-size: 0.9em;
+      }
+
+      iframe {
+        height: 600px;
+      }
+
+      body {
+        padding: 20px 15px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      h1 {
+        font-size: 1.4em;
+      }
+
+      iframe {
+        height: 400px;
+      }
+
+      body {
+        padding: 15px 10px;
+      }
     }
   </style>
 </head>
 <body>
 
-  <h1>Rap Playlist by Iconx9912</h1>
+  <div class="container">
+    <h1>Rap Playlist</h1>
+    <p class="subtitle">by Iconx9912</p>
 
-  <!-- Large Spotify Playlist Embed -->
-  <iframe 
-      src="https://open.spotify.com/embed/playlist/5cq0UgWIJVaMzjLk950TNz"
-      width="1000"
-      height="800"
-      frameborder="0"
-      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
-  </iframe>
+    <iframe 
+        src="https://open.spotify.com/embed/playlist/5cq0UgWIJVaMzjLk950TNz?utm_source=generator"
+        frameborder="0"
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+        loading="lazy">
+    </iframe>
+  </div>
 
 </body>
 </html>
